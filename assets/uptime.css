@@ -1,0 +1,32 @@
+/*
+ * uptime.ransomware.live theme
+ * Reskin of upptime/status-page's light.css to match the ransomware.live
+ * light theme palette (see www/static/style.css :root).
+ * https://github.com/upptime/status-page/blob/HEAD/static/themes/light.css
+ */
+:root {
+  --body-background-color: #f2f6fa;
+  --body-text-color: #0f172a;
+  --card-background-color: #ffffff;
+  --nav-background-color: #ffffff;
+  --nav-border-bottom-color: #d7e0eb;
+  --nav-current-border-bottom-color: #3cb371;
+  --card-border-color: #d7e0eb;
+  --down-border-left-color: #e5534b;
+  --down-background-color: rgba(229, 83, 75, 0.1);
+  --degraded-border-left-color: #d4a72c;
+  --up-border-left-color: #3cb371;
+  --tag-color: #ffffff;
+  --tag-up-background-color: #3cb371;
+  --tag-down-background-color: #e5534b;
+  --tag-degraded-background-color: #d4a72c;
+  --change-background-color: #d4a72c;
+  --error-button-border-color: #2a8a55;
+  --error-button-background-color: #e5534b;
+  --error-button-color: #ffffff;
+  --submit-button-border-color: #2a8a55;
+  --submit-button-background-color: #3cb371;
+  --submit-button-color: #ffffff;
+  --graph-opacity: 1;
+  --graph-filter: none;
+}

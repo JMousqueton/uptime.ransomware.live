@@ -2,23 +2,38 @@
 owner: jmousqueton # Your GitHub organization or username, where this repository lives
 repo: uptime.ransomware.live # The name of this repository
 
+# maxResponseTime: above 10 s a check is reported as degraded (Upptime's default is 60 s,
+# so the degraded state never triggered).
 sites:
   - name: Ransomware.live (site)
     url: https://www.ransomware.live
+    maxResponseTime: 10000
   - name: Ransomware.live (API-Pro)
     url: https://api-pro.ransomware.live/health
+    maxResponseTime: 10000
   - name: Ransomware.live (API)
-    url: https://api.ransomware.live
+    # The API root redirects to the v1 docs (/v1/ -> /apidocs/): check a real v2 endpoint.
+    url: https://api.ransomware.live/v2/info
+    # The free API allows 1 request per minute per IP and GitHub runners share their IPs:
+    # a 429 still proves the API is answering.
+    expectedStatusCodes:
+      - 200
+      - 429
+    maxResponseTime: 10000
   - name: Ransomware.live (map)
     url: https://map.ransomware.live
+    maxResponseTime: 10000
 
 status-website:
   # Add your custom domain name, or remove the `cname` line if you don't have a domain
   # Uncomment the `baseUrl` line if you don't have a custom domain and add your repo name there
-  themeUrl: https://static.ransomware.live/uptime.css
+  # Theme, logo and favicon are served from ./assets (copied to the site root by Upptime),
+  # so the status page keeps its look when the monitored server is down.
+  themeUrl: /uptime.css
   cname: uptime.ransomware.live
   # baseUrl: /your-repo-name
-  logoUrl: https://images.ransomware.live/ransomwarelive.svg
+  logoUrl: /ransomwarelive.svg
+  favicon: /favicon.png
   name: Ransomware.live Status
   introTitle: "**Ransomware.live** status page"
   introMessage: "This page is powered entirely by GitHub."
