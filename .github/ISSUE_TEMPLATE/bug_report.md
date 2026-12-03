@@ -3,11 +3,11 @@ name: Bug report
 about: Create a report to help us improve
 title: ''
 labels: 'bug'
-assignees: 'AnandChowdhary'
+assignees: ''
 
 ---
 
-<!-- If you have a question, you should use Discussions instead: https://github.com/orgs/upptime/discussions -->
+<!-- Outages of ransomware.live are detected and reported automatically: check https://uptime.ransomware.live first. -->
 
 **Describe the bug**
 A clear and concise description of what the bug is.
