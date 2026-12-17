@@ -13,7 +13,7 @@
     "time": 1358,
     "timeDay": 873,
     "timeWeek": 870,
-    "timeMonth": 974,
+    "timeMonth": 972,
     "timeYear": 1358,
     "dailyMinutesDown": {
       "2026-10-28": 851,
@@ -36,7 +36,7 @@
     "time": 518,
     "timeDay": 531,
     "timeWeek": 493,
-    "timeMonth": 524,
+    "timeMonth": 525,
     "timeYear": 518,
     "dailyMinutesDown": {}
   },
@@ -45,23 +45,24 @@
     "url": "https://api.ransomware.live",
     "icon": "https://icons.duckduckgo.com/ip3/api.ransomware.live.ico",
     "slug": "ransomware-live-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.09%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.09%",
-    "time": 2261,
-    "timeDay": 3823,
-    "timeWeek": 2277,
-    "timeMonth": 1916,
-    "timeYear": 2261,
+    "time": 2249,
+    "timeDay": 2702,
+    "timeWeek": 2075,
+    "timeMonth": 1864,
+    "timeYear": 2249,
     "dailyMinutesDown": {
       "2026-09-13": 293,
       "2026-10-28": 815,
       "2026-10-27": 85,
       "2026-11-15": 672,
-      "2026-11-14": 12
+      "2026-11-14": 12,
+      "2026-12-17": 0
     }
   },
   {
@@ -78,7 +79,7 @@
     "time": 633,
     "timeDay": 618,
     "timeWeek": 595,
-    "timeMonth": 650,
+    "timeMonth": 649,
     "timeYear": 633,
     "dailyMinutesDown": {
       "2026-09-13": 293
